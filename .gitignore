@@ -1,0 +1,19 @@
+# Dependencias de Node
+node_modules/
+
+# Archivos generados
+dist/
+coverage/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+.env
+.env.*
+!.env.example
